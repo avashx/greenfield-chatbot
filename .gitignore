@@ -1,0 +1,19 @@
+# Secrets: never commit
+.env
+
+# Created when the app runs
+data/
+
+# Not part of the submission: the brief (it has a staff email address),
+# and my own video and interview preparation
+ASSIGNMENT.md
+videos/
+interview_guide.pdf
+*_guide.pdf
+notes/
+prep/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greenfield Motors Service</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Services and open slots">
+      <div class="sidebar-header">
+        <h1 class="sidebar-title">Greenfield Motors</h1>
+        <button class="icon-btn only-small" id="close-sidebar" aria-label="Back to chat">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="sidebar-scroll">
+        <h2 class="list-section">Services</h2>
+        <div id="services"></div>
+        <h2 class="list-section">Appointment slots</h2>
+        <div class="legend"><span>Open</span><span class="taken">Booked</span></div>
+        <div id="slots"></div>
+      </div>
+    </aside>
+
+    <main class="chat-area">
+      <header class="chat-header">
+        <img class="avatar" src="icon.svg" alt="" width="40" height="40">
+        <div class="chat-header-info">
+          <div class="chat-header-name">Service assistant</div>
+          <div class="chat-header-sub" id="status">Questions and bookings</div>
+        </div>
+        <button class="icon-btn only-small" id="open-sidebar" aria-label="Services and slots">
+          <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg>
+        </button>
+        <button class="icon-btn" id="theme" aria-label="Switch light or dark mode">
+          <svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+        </button>
+        <button class="icon-btn" id="new-chat" aria-label="Start a new chat">
+          <svg viewBox="0 0 24 24"><path d="M12 5H7a3 3 0 0 0-3 3v9a3 3 0 0 0 3 3h9a3 3 0 0 0 3-3v-5"/><path d="M10 14l1-3.5L18.500 3a1.800 1.800 0 0 1 2.500 2.500L13.500 13z"/></svg>
+        </button>
+      </header>
+
+      <div class="messages" id="messages" role="log" aria-live="polite"></div>
+
+      <form class="composer" id="composer">
+        <input type="text" id="input" placeholder="Message" aria-label="Message"
+               maxlength="1000" autocomplete="off" autofocus>
+        <button class="send-btn" id="send" aria-label="Send">
+          <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
